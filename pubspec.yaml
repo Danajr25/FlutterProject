@@ -1,0 +1,164 @@
+name: gem_penang
+description: "GEM Penang - Explore the World, Your Way"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  intl: ^0.20.1
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/bg/logo.png"
+  remove_alpha_ios: true
+  background_color_ios: "#F5F0E8"
+  adaptive_icon_background: "#F5F0E8"
+  adaptive_icon_foreground: "assets/bg/logo.png"
+  windows:
+    generate: true
+    image_path: "assets/bg/logo.png"
+  web:
+    generate: true
+    image_path: "assets/bg/logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/bg/
+    - assets/cuisine/c01/
+    - assets/cuisine/c02/
+    - assets/cuisine/c03/
+    - assets/cuisine/c04/
+    - assets/cuisine/c05/
+    - assets/cuisine/c06/
+    - assets/cuisine/c07/
+    - assets/cuisine/c08/
+    - assets/cuisine/c09/
+    - assets/cuisine/c10/
+    - assets/cuisine/c11/
+    - assets/cuisine/c12/
+    - assets/cuisine/c13/
+    - assets/cuisine/c14/
+    - assets/cuisine/c15/
+    - assets/cuisine/c16/
+    - assets/cuisine/c17/
+    - assets/cuisine/c18/
+    - assets/cuisine/c19/
+    - assets/cuisine/c20/
+    - assets/cuisine/c21/
+    - assets/cuisine/c22/
+    - assets/cuisine/c23/
+    - assets/cuisine/c24/
+    - assets/cuisine/c25/
+    - assets/cuisine/c26/
+    - assets/cuisine/c27/
+    - assets/cuisine/c28/
+    - assets/cuisine/c29/
+    - assets/cuisine/c30/
+    - assets/cuisine/c31/
+    - assets/cuisine/c32/
+    - assets/cuisine/c33/
+    - assets/cuisine/c34/
+    - assets/cuisine/c35/
+    - assets/cuisine/c36/
+    - assets/cuisine/c37/
+    - assets/cuisine/c38/
+    - assets/cuisine/c39/
+    - assets/cuisine/c40/
+    - assets/lifestyle/l01/
+    - assets/lifestyle/l02/
+    - assets/lifestyle/l03/
+    - assets/lifestyle/l04/
+    - assets/lifestyle/l05/
+    - assets/lifestyle/l06/
+    - assets/lifestyle/l07/
+    - assets/lifestyle/l08/
+    - assets/lifestyle/l09/
+    - assets/lifestyle/l10/
+    - assets/lifestyle/l11/
+    - assets/lifestyle/l12/
+    - assets/lifestyle/l13/
+    - assets/lifestyle/l14/
+    - assets/lifestyle/l15/
+    - assets/lifestyle/l16/
+    - assets/lifestyle/l17/
+    - assets/lifestyle/l18/
+    - assets/lifestyle/l19/
+    - assets/lifestyle/l20/
+    - assets/lifestyle/l21/
+    - assets/lifestyle/l22/
+    - assets/nature/n01/
+    - assets/nature/n02/
+    - assets/nature/n03/
+    - assets/nature/n04/
+    - assets/nature/n05/
+    - assets/nature/n06/
+    - assets/nature/n07/
+    - assets/nature/n08/
+    - assets/nature/n09/
+    - assets/nature/n10/
+    - assets/nature/n11/
+    - assets/nature/n12/
+    - assets/nature/n13/
+    - assets/nature/n14/
+    - assets/nature/n15/
+    - assets/nature/n16/
+    - assets/nature/n17/
+    - assets/nature/n18/
+    - assets/nature/n19/
+    - assets/nature/n20/
+    - assets/nature/n21/
+    - assets/nature/n22/
+    - assets/nature/n23/
+    - assets/scenic/s01/
+    - assets/scenic/s02/
+    - assets/scenic/s03/
+    - assets/scenic/s04/
+    - assets/scenic/s05/
+    - assets/scenic/s06/
+    - assets/scenic/s07/
+    - assets/scenic/s08/
+    - assets/scenic/s09/
+    - assets/scenic/s10/
+    - assets/scenic/s11/
+    - assets/scenic/s12/
+    - assets/scenic/s13/
+    - assets/scenic/s14/
+    - assets/scenic/s15/
+    - assets/scenic/s16/
+    - assets/scenic/s17/
+    - assets/scenic/s18/
+    - assets/scenic/s19/
+    - assets/scenic/s20/
+    - assets/scenic/s21/
+    - assets/scenic/s22/
+    - assets/scenic/s23/
+    - assets/scenic/s24/
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
